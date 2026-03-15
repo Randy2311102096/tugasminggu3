@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Formulir Pendaftaran Praktikan</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("background.jpg"); 
+    background-size: cover;
+}
+
+.container{
+    width: 450px;
+    margin: 80px auto;
+    background: rgb(14, 194, 74);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(27, 33, 211);
+}
+
+h2{
+    text-align: center;
+}
+
+label{
+    display: inline-block;
+    width: 120px;
+    margin-top: 8px;
+}
+
+input, select, textarea{
+    padding: 5px;
+    margin-top: 5px;
+}
+
+button{
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: none;
+    background: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkblue;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Formulir Pendaftaran Praktikan</h2>
+
+<form>
+
+<label>Nama</label>
+<input type="text" name="nama" placeholder="Randy Lambas Batubara"><br>
+
+<label>NIM</label>
+<input type="text" name="nim" placeholder="2311102096"><br>
+
+<label>Username</label>
+<input type="text" name="username"><br>
+
+<label>Password</label>
+<input type="password" name="password"><br>
+
+<label>Email</label>
+<input type="email" name="email"><br>
+
+<label>Jenis Kelamin</label>
+<input type="radio" name="jk">Pria
+<input type="radio" name="jk">Wanita
+<br>
+
+<label>Hobi</label>
+<input type="checkbox">Renang
+<input type="checkbox">Bersepeda
+<input type="checkbox">Memancing
+<br>
+
+<label>Jenjang Pendidikan</label>
+<select>
+<option>Pilih</option>
+<option>Masih Kuliah</option>
+<option>Tamat D3</option>
+<option>Tamat S1</option>
+<option>Tamat S2</option>
+<option>Tamat S3</option>
+</select>
+<br>
+
+<label>Kritik & Saran</label>
+<textarea rows="3" cols="25"></textarea>
+<br>
+
+<button type="reset">Cancel</button>
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
